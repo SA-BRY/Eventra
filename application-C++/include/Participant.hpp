@@ -9,7 +9,7 @@ private:
   string role;
 
 public:
-  Participant(int id, string fullName, string role);
+  Participant(string id, string fullName, string role);
   void updateInfo(std::string fullName);
   void changeRole(std::string role);
   void displayInfo() const;
